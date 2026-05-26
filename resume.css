@@ -1,0 +1,58 @@
+body{background-color:green}
+
+h1
+{
+   color:violet;
+   font-size:35px;
+   font-family:calibri;
+   text-align:20pxIndent;
+}
+
+
+p
+{
+   color:blue;
+   font-size:25px;
+   font-family:Goudy Stout;
+}
+
+li
+{
+   color:red;
+   font-size:20px;
+   font-family:Arial Black;
+   
+}
+
+tr
+{
+   background-color:red;
+   word-color:aqua;
+   font-size:20px;
+   font-family:forte;
+}
+
+th
+{
+   color:mustard;
+}
+
+
+td
+{  
+   color:navyblue;
+}
+
+SCHOOL
+{
+   color:navyblue;
+}
+
+
+h2
+{
+    color:grey;
+    font-Wide Latin;
+    font-size:30px;
+}
+  
